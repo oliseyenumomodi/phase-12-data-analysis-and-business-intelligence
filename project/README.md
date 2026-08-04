@@ -1,16 +1,30 @@
-# Executive Sales Performance Dashboard with KPIs — Starter
+# Executive Sales Performance Dashboard
 
-This is the clean learner starting point for Phase 12.
+A fictional cross-tool business-intelligence capstone.
 
-## Goal
+## Included
+- sales and target CSV data;
+- Excel production workbook;
+- analytical SQL schema and queries;
+- Python KPI package and tests;
+- Power Query M script;
+- Power BI star-schema specification;
+- DAX measure library;
+- KPI dictionary and reconciliation workflow.
 
-Build the **Executive Sales Performance Dashboard with KPIs** while following the module-based tags and capstone milestones.
+## Python tests
+```bash
+cd python
+PYTHONPATH=src python -m unittest discover -s tests -v
+```
 
-## Required evidence
+## Python pipeline
+Install the project dependencies, then run:
+```bash
+sales-analytics
+```
 
-- implementation;
-- tests or validation;
-- setup guide;
-- architecture or workflow notes;
-- known limitations;
-- final case study.
+## Power BI
+Create file-path parameters, load the CSV sources, construct the documented star schema and add the supplied DAX measures.
+
+All data, customers, products, targets and commercial activity are fictional.
