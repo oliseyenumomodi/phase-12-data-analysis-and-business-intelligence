@@ -6,11 +6,19 @@
 
 [![YouTube](https://img.shields.io/badge/YouTube-Oliseyenum%20Omodi-red?logo=youtube)](https://www.youtube.com/@oliseyenumomodi)
 [![Academy](https://img.shields.io/badge/Academy-Illumination%20Gate-blue)](https://github.com/oliseyenumomodi/illumination-gate-software-engineering-academy)
-[![Website](https://img.shields.io/badge/Website-oliseyenum.dev-purple)](https://oliseyenum.dev)
+[![Website](https://img.shields.io/badge/Website-oliseyenum.tech-purple)](https://oliseyenum.tech)
 
 This is a **self-paced learning repository**. Follow the modules in the recommended order, but study and practise according to your own schedule.
 
 The completed project is available on `main`. The `starter` branch provides a clean beginning.
+
+## Start here: Executive Sales Dashboard
+
+Turn sales data into a dashboard you can explain to a business owner. Start with three questions: What changed? Which segment drove it? Do the totals reconcile with the source?
+
+- **Review the reference:** Open the [completed project on main](./project/) and the [assessment rubric](./assessment/).
+- **Build it yourself:** Follow [Getting Started](./GETTING_STARTED.md) on the `starter` branch, then compare your work with `main`.
+- **Try a related example in your browser:** The [Studio retail dashboard](https://oliseyenum.tech/analytics/retail) is a separate demo with simulated data. Switch between Online and In store to see which channel drove the change in gross profit.
 
 ## What you will build
 
